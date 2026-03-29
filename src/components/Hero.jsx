@@ -2,7 +2,7 @@ import heroImg from "../assets/fotbarSND26.jpg";
 
 export default function Hero() {
   return (
-    <section className="pt-48 pb-20 px-6 max-w-7xl mx-auto">
+    <section className="pt-38 pb-20 px-6 max-w-7xl mx-auto">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         <div className="lg:col-span-7">
           <div className="inline-flex items-center gap-2 bg-tertiary-fixed px-4 py-1.5 rounded-full mb-6">
